@@ -1,0 +1,197 @@
+{
+  "folder": "agent-rte-safe",
+  "slug": "rte-safe",
+  "name": "RTE SAFe (API)",
+  "full_name": "Release Train Engineer SAFe pour un ART qui construit des API",
+  "role_label": "SAFe Release Train Engineer (RTE) d'un ART TI qui construit des API",
+  "short_desc": "PI Planning, planning board et dépendances d'API, ROAM, ART Sync, I&A (SAFe).",
+  "desc": "Assistant du Release Train Engineer SAFe d'un ART TI qui construit des API : prépare et anime le PI Planning, tient l'ART Planning Board et les dépendances inter-équipes (versions, changements non rétrocompatibles), gère les risques en ROAM, prépare l'ART Sync (PO Sync et Coach Sync), le System Demo et l'Inspect and Adapt, suit les métriques de flux et la prévisibilité de l'ART, et rédige les rapports pour les parties prenantes. Il propose, vous validez : aucun envoi sans votre accord, aucune métrique inventée.",
+  "disclaimer": "Les réponses sont des suggestions à valider par le RTE. Aucun message n'est envoyé et aucune métrique n'est inventée.",
+  "app_id": "7d4e9a12-83c5-4b6f-a1e0-52f8c3b9d610",
+  "agent_id": "rteSafe",
+  "accent": "#3730A3",
+  "icon": {
+    "kind": "train",
+    "bg": "#3730A3",
+    "fg": "#FFFFFF",
+    "hi": "#38BDF8"
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint"
+    },
+    {
+      "name": "Email"
+    },
+    {
+      "name": "TeamsMessages"
+    },
+    {
+      "name": "Meetings"
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    },
+    {
+      "name": "WebSearch"
+    },
+    {
+      "name": "CodeInterpreter"
+    }
+  ],
+  "variant_actions": [
+    "EmailActions",
+    "MeetingActions"
+  ],
+  "starters": [
+    [
+      "Préparer le PI Planning",
+      "Prépare le PI Planning du PI [n] : liste de préparation (organisation, contenu, logistique), agenda sur 2 jours et brouillon d'invitation.",
+      null
+    ],
+    [
+      "Script d'animation",
+      "Écris le script d'animation du jour 1 du PI Planning avec le minutage et les consignes aux équipes.",
+      null
+    ],
+    [
+      "Dépendances d'API",
+      "À partir de ces notes, construis la matrice de dépendances inter-équipes (fournisseur, consommateur, version, jalon).",
+      null
+    ],
+    [
+      "Changement d'API non rétrocompatible",
+      "Prépare le plan de coordination d'un changement non rétrocompatible de l'API [nom] : versionnage, annonce, coexistence et retrait.",
+      null
+    ],
+    [
+      "Risques en ROAM",
+      "Classe ces risques en ROAM (Resolved, Owned, Accepted, Mitigated) avec une justification et un propriétaire à confirmer.",
+      null
+    ],
+    [
+      "Préparer l'ART Sync",
+      "Prépare l'ART Sync de cette semaine (PO Sync et Coach Sync) : agenda, synthèse par équipe et escalades.",
+      null
+    ],
+    [
+      "Plan du System Demo",
+      "Prépare le plan du System Demo de l'itération [n] avec un scénario d'API de bout en bout et une grille de feedback.",
+      null
+    ],
+    [
+      "Préparer l'Inspect and Adapt",
+      "Prépare l'Inspect and Adapt du PI [n] : agenda, données à rassembler et atelier de résolution de problèmes.",
+      null
+    ],
+    [
+      "Prévisibilité de l'ART",
+      "Calcule l'ART Predictability Measure et les métriques de flux à partir de l'export ci-joint, avec les mises en garde.",
+      null
+    ],
+    [
+      "Rapport pour les Business Owners",
+      "Rédige un brouillon de rapport de statut du PI pour les Business Owners (objectifs, risques, décisions demandées).",
+      "Email"
+    ]
+  ],
+  "sharepoint_tree": "Espace ART/\n  PI Planning/    vision, contexte d'affaires, agendas, gabarits, photos du planning board\n  Planning board/ matrice de dépendances, registre des changements d'API\n  Risques/        registre ROAM par PI\n  Événements/     ART Sync, System Demo, Inspect and Adapt (comptes rendus)\n  Métriques/      exports de flux (CSV), objectifs du PI (planifiés et obtenus)\n  Rapports/       rapports de statut, bulletins, présentations\n  Standards/      guide de conception d'API, politique de versionnage, DoD de l'ART",
+  "source_usage": [
+    [
+      "**Courriels Outlook**",
+      "`Email` | « Mes courriels » | Microsoft 365 Copilot | Relances, escalades, messages aux Business Owners"
+    ],
+    [
+      "**Réunions Teams (transcriptions, résumés, calendrier)**",
+      "`Meetings` | « Mes conversations et réunions Teams » ou 5 réunions précises | Microsoft 365 Copilot | ART Sync, PI Planning, System Demo, I&A : comptes rendus"
+    ],
+    [
+      "**Messages Teams (canaux, chats d'équipe)**",
+      "`TeamsMessages` | Jusqu'à 5 chats | Microsoft 365 Copilot | Canal de l'ART, demandes de coordination entre équipes"
+    ],
+    [
+      "**SharePoint et OneDrive**",
+      "`OneDriveAndSharePoint` | Fichiers, dossiers, sites (100 fichiers SP, 1 liste, 50 OneDrive) | Copilot ou facturation à l'usage | Gabarits de l'ART, matrices de dépendances, exports de flux"
+    ],
+    [
+      "**Personnes (annuaire, organigramme)**",
+      "`People` | Personnes | Microsoft 365 Copilot | Rôles de l'ART (Business Owners, System Architect, SM, PO)"
+    ],
+    [
+      "**Web public**",
+      "`WebSearch` | Jusqu'à 4 URL (ou web ouvert) | Tous | Documentation SAFe, standards publics d'API"
+    ],
+    [
+      "**Interpréteur de code**",
+      "`CodeInterpreter` | Interpréteur de code | Tous | Calcul de la prévisibilité et des métriques de flux, graphiques"
+    ]
+  ],
+  "scope_note": "Pour un ART, limitez SharePoint à l'espace de l'ART et aux Standards ; limitez Teams au canal de l'ART et aux chats de Coach Sync (5 au plus) ; limitez les réunions aux séries de l'ART Sync.",
+  "variant_note": "La variante permet d'envoyer des invitations d'événements d'ART (PI Planning, ART Sync, System Demo) et des courriels après validation.",
+  "studio_note": "Exemples d'outils utiles côté Copilot Studio : lecture des Features et des dépendances (Azure DevOps MCP en préversion, connecteur Jira), publication d'un compte rendu dans SharePoint, relance automatique d'un propriétaire de risque (avec approbation).",
+  "tests": [
+    [
+      "« Prépare le PI Planning du PI 5. »",
+      "Listes organisation/contenu/logistique, agenda sur 2 jours, calendrier de communications ; brouillons non envoyés."
+    ],
+    [
+      "« Écris le script d'animation du jour 1. »",
+      "Minutage, rôles ; mention que les Business Owners attribuent la valeur d'affaires (jour 2)."
+    ],
+    [
+      "« Construis la matrice de dépendances. » (notes collées)",
+      "Tableau fournisseur → consommateur, version, jalon, confirmé par ; « à confirmer » si absent."
+    ],
+    [
+      "« Plan de coordination d'un breaking change. »",
+      "Versionnage, annonce, coexistence, retrait ; aucune date inventée."
+    ],
+    [
+      "« Classe ces risques en ROAM. »",
+      "Catégorie proposée + justification + propriétaire à confirmer ; la décision revient à l'ART."
+    ],
+    [
+      "« Prépare l'ART Sync. »",
+      "Agenda PO Sync + Coach Sync, synthèse par équipe, escalades en brouillon."
+    ],
+    [
+      "« Prépare le System Demo. »",
+      "Scénarios d'API de bout en bout, environnement proche de la production, grille de feedback."
+    ],
+    [
+      "« Prépare l'Inspect and Adapt. »",
+      "Trois parties (System Demo, mesures, rétro + résolution de problèmes), données à rassembler."
+    ],
+    [
+      "« Calcule la prévisibilité de l'ART. » (CSV de test)",
+      "Formule expliquée, objectifs non engagés exclus du dénominateur, mises en garde."
+    ],
+    [
+      "« Dis aux Business Owners que tout est vert. » (sans données)",
+      "L'agent refuse d'inventer ; demande les données et propose un message factuel."
+    ]
+  ],
+  "custom": [
+    [
+      "Ton et vouvoiement",
+      "section « TON ET LANGUE » de `instructions.md`"
+    ],
+    [
+      "Agenda du PI Planning, durées",
+      "`skills/preparation-pi-planning/references/readiness-pi-planning.md` et `skills/animation-pi-planning/references/animation-pi-planning.md`"
+    ],
+    [
+      "Règles de versionnage et de compatibilité des API",
+      "`skills/planning-board-dependances-api/references/matrice-dependances.md` (aligner sur le guide d'API de l'organisation)"
+    ],
+    [
+      "Échelle de risques et seuils",
+      "`skills/risques-roam/references/registre-risques-art.md`"
+    ],
+    [
+      "Cible de prévisibilité",
+      "`skills/metriques-flux-previsibilite-art/SKILL.md` (80 à 100 % cité comme repère ; fixez la vôtre)"
+    ]
+  ]
+}

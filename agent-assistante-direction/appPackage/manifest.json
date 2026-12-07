@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.0.0",
+  "id": "3f6c2c1e-8b6d-4a53-9c1a-7d2e5f0a9b41",
+  "developer": {
+    "name": "Votre organisation",
+    "websiteUrl": "https://www.example.com",
+    "privacyUrl": "https://www.example.com/confidentialite",
+    "termsOfUseUrl": "https://www.example.com/conditions"
+  },
+  "name": {
+    "short": "Assistante de direction",
+    "full": "Assistante de direction pour Microsoft 365 Copilot"
+  },
+  "description": {
+    "short": "Agenda, courriels, réunions, voyages et suivis : votre adjointe de direction.",
+    "full": "Assistante de direction : l'adjointe numérique qui prépare votre agenda, trie et rédige des brouillons de courriels, produit comptes rendus et suivis d'actions, organise les déplacements, livre le briefing du matin, rédige notes de service et prépare les conseils d'administration. Elle propose, vous validez : aucun envoi sans votre accord."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#1F4E79",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "assistanteDirection",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}

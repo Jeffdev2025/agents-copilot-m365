@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.0.0",
+  "id": "b2a1c7d4-5e31-4f0b-9a6e-3c8d1f2e7a05",
+  "developer": {
+    "name": "Votre organisation",
+    "websiteUrl": "https://www.example.com",
+    "privacyUrl": "https://www.example.com/confidentialite",
+    "termsOfUseUrl": "https://www.example.com/conditions"
+  },
+  "name": {
+    "short": "Scrum Master SAFe (API)",
+    "full": "Scrum Master / Team Coach SAFe pour équipes API"
+  },
+  "description": {
+    "short": "Facilitation, rétros, flux, obstacles, DoD API et PI Planning d'équipe (SAFe).",
+    "full": "Assistant du Scrum Master/Team Coach SAFe d'une équipe TI qui construit des API : prépare et facilite Iteration Planning, Team Sync, Refinement, Iteration Review et rétrospective, lit les métriques de flux à partir de vos exports, suit les obstacles et les risques (ROAM), tient la Definition of Done des API (contrat OpenAPI, tests de contrat, sécurité, documentation) et prépare le PI Planning de l'équipe. Il propose, vous validez : aucun envoi sans votre accord, aucune métrique inventée."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#0F766E",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "scrumMasterSafe",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}

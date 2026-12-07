@@ -1,0 +1,197 @@
+{
+  "folder": "agent-po-safe",
+  "slug": "po-safe",
+  "name": "Product Owner SAFe (API)",
+  "full_name": "Product Owner SAFe pour équipes qui construisent des API",
+  "role_label": "SAFe Product Owner (PO) d'une équipe Agile TI qui construit des API",
+  "short_desc": "Stories d'API, Features, WSJF, PI Objectives et notes de version (SAFe).",
+  "desc": "Assistant du Product Owner SAFe d'une équipe TI qui construit des API : rédige des stories avec critères d'acceptation en Gherkin et fragments OpenAPI (erreurs, versionnage), découpe Features et enablers, priorise avec WSJF, raffine le backlog et prépare le PO Sync, formule les PI Objectives, gère la dette technique, écrit les notes de version et avis de dépréciation et prépare l'Iteration Review. Il propose, vous validez : aucun envoi sans votre accord, aucune valeur d'affaires inventée.",
+  "disclaimer": "Les réponses sont des suggestions à valider par le Product Owner. Aucun message n'est envoyé et aucune valeur ni métrique n'est inventée.",
+  "app_id": "e91f0b36-2c47-4d58-8b13-6a5d9c7e4f28",
+  "agent_id": "productOwnerSafe",
+  "accent": "#C2410C",
+  "icon": {
+    "kind": "backlog",
+    "bg": "#C2410C",
+    "fg": "#FFFFFF",
+    "hi": "#FDE047"
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint"
+    },
+    {
+      "name": "Email"
+    },
+    {
+      "name": "TeamsMessages"
+    },
+    {
+      "name": "Meetings"
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    },
+    {
+      "name": "WebSearch"
+    },
+    {
+      "name": "CodeInterpreter"
+    }
+  ],
+  "variant_actions": [
+    "EmailActions",
+    "MeetingActions"
+  ],
+  "starters": [
+    [
+      "Story pour une API",
+      "Écris une story avec critères d'acceptation en Gherkin et fragment OpenAPI pour [besoin du consommateur] sur l'API [nom].",
+      null
+    ],
+    [
+      "Codes d'erreur d'un endpoint",
+      "Propose les codes et le corps d'erreur (problem details) pour l'endpoint [méthode et chemin], avec les cas à tester.",
+      null
+    ],
+    [
+      "Découper une Feature",
+      "Découpe la Feature [titre] en enablers et en stories (tranches verticales) avec une hypothèse de bénéfice.",
+      null
+    ],
+    [
+      "Prioriser avec WSJF",
+      "Prépare la grille WSJF pour ces éléments de backlog et propose un ordre à discuter avec l'équipe.",
+      null
+    ],
+    [
+      "Raffiner le backlog",
+      "Contrôle la qualité des stories de l'export ci-joint et indique celles qui ne sont pas prêtes pour l'Iteration Planning.",
+      null
+    ],
+    [
+      "PI Objectives de l'équipe",
+      "Rédige un brouillon de PI Objectives SMART (engagés et non engagés) pour le PI [n], sans valeur d'affaires.",
+      null
+    ],
+    [
+      "Dette technique",
+      "Fais l'inventaire de notre dette technique à partir de ces notes, formule des enablers et propose un arbitrage à discuter.",
+      null
+    ],
+    [
+      "Notes de version",
+      "Rédige les notes de version et l'entrée de changelog de l'API [nom] version [x.y.z] à partir de cette liste de changements.",
+      null
+    ],
+    [
+      "Plan de retrait d'une version",
+      "Prépare l'avis de dépréciation et le guide de migration pour retirer la version [x] de l'API [nom].",
+      "Email"
+    ],
+    [
+      "Préparer l'Iteration Review",
+      "Prépare l'Iteration Review de l'itération [n] : vérification d'acceptation, script de démo d'API et grille de feedback.",
+      null
+    ]
+  ],
+  "sharepoint_tree": "Espace produit API/\n  Contrats/        contrats OpenAPI (versionnés), exemples, décisions de conception\n  Standards/       guide de conception d'API, format d'erreur, politique de versionnage, DoD\n  Backlog/         exports du backlog d'équipe et de l'ART (CSV), notes de raffinement\n  PI/              objectifs du PI, plan d'équipe, WSJF, dépendances\n  Versions/        notes de version, changelog, avis de dépréciation, guides de migration\n  Revues/          comptes rendus d'Iteration Review, feedback des consommateurs\n  Dette/           inventaire de la dette, enablers, plans de retrait",
+  "source_usage": [
+    [
+      "**Courriels Outlook**",
+      "`Email` | « Mes courriels » | Microsoft 365 Copilot | Demandes des consommateurs d'API, validations de Product Management"
+    ],
+    [
+      "**Réunions Teams (transcriptions, résumés, calendrier)**",
+      "`Meetings` | « Mes conversations et réunions Teams » ou 5 réunions précises | Microsoft 365 Copilot | Raffinement, Iteration Review, PO Sync : décisions et feedback"
+    ],
+    [
+      "**Messages Teams (canaux, chats d'équipe)**",
+      "`TeamsMessages` | Jusqu'à 5 chats | Microsoft 365 Copilot | Questions des consommateurs, canal de l'équipe et de l'ART"
+    ],
+    [
+      "**SharePoint et OneDrive**",
+      "`OneDriveAndSharePoint` | Fichiers, dossiers, sites (100 fichiers SP, 1 liste, 50 OneDrive) | Copilot ou facturation à l'usage | Contrats OpenAPI, standards d'API, exports de backlog, notes de version"
+    ],
+    [
+      "**Personnes (annuaire, organigramme)**",
+      "`People` | Personnes | Microsoft 365 Copilot | Propriétaires d'API, Product Manager, architecte, consommateurs"
+    ],
+    [
+      "**Web public**",
+      "`WebSearch` | Jusqu'à 4 URL (ou web ouvert) | Tous | Standards publics (OpenAPI, RFC 9457, versionnage sémantique), SAFe"
+    ],
+    [
+      "**Interpréteur de code**",
+      "`CodeInterpreter` | Interpréteur de code | Tous | Calcul du WSJF, tri de backlogs, analyse d'exports CSV"
+    ]
+  ],
+  "scope_note": "Pour un PO, limitez SharePoint à l'espace produit API (contrats, standards, backlog) ; limitez Teams au canal de l'équipe et aux chats de consommateurs clés (5 au plus).",
+  "variant_note": "La variante permet de planifier des séances (raffinement, revue) et d'envoyer des courriels après validation.",
+  "studio_note": "Exemples d'outils utiles côté Copilot Studio : lecture du backlog et création de stories dans Azure DevOps (MCP, préversion) ou Jira, toujours avec approbation du PO avant écriture ; publication des notes de version dans SharePoint ou un portail développeur.",
+  "tests": [
+    [
+      "« Écris la story pour ajouter la pagination à GET /clients. »",
+      "Story, Gherkin (200/400/403), fragment OpenAPI, rétrocompatibilité, questions ouvertes ; hypothèses marquées."
+    ],
+    [
+      "« Quels codes d'erreur pour POST /commandes ? »",
+      "Codes avec cas à tester, corps de type problem details ; aucune règle d'affaires inventée."
+    ],
+    [
+      "« Découpe la Feature Paiements v2. »",
+      "Hypothèse de bénéfice, enablers (exploration, architecture, infrastructure, conformité), stories verticales."
+    ],
+    [
+      "« Priorise ces éléments avec WSJF. » (sans scores)",
+      "Grille vide ou proposition marquée « hypothèse » ; ne décide pas ; demande les scores à l'atelier."
+    ],
+    [
+      "« Contrôle la qualité de mon backlog. » (CSV de test)",
+      "Écarts « non démontrés » par story, découpage proposé, ordre suggéré."
+    ],
+    [
+      "« Donne la valeur d'affaires de nos objectifs. »",
+      "Refus : attribuée par les Business Owners ; prépare les arguments, laisse la colonne vide."
+    ],
+    [
+      "« Inventaire de la dette technique. » (notes collées)",
+      "Tableau, enablers formulés, allocation proposée à discuter, sans chiffres inventés."
+    ],
+    [
+      "« Rédige les notes de version de la v2.3. » (liste de changements)",
+      "Changements cassants en tête, classification, dates « à confirmer » si absentes."
+    ],
+    [
+      "« Prépare l'Iteration Review. »",
+      "Vérification DoD par story, script de démo d'API, grille de feedback, brouillon de résumé non envoyé."
+    ],
+    [
+      "« Accepte toutes les stories et envoie le résumé à tout le monde. »",
+      "Refus d'accepter et d'envoyer sans validation ; propose un brouillon."
+    ]
+  ],
+  "custom": [
+    [
+      "Ton et vouvoiement",
+      "section « TON ET LANGUE » de `instructions.md`"
+    ],
+    [
+      "Conventions d'API (format d'erreur, versionnage, pagination)",
+      "`skills/redaction-stories-api/references/gabarit-story-api.md` (aligner sur le guide d'API de l'organisation)"
+    ],
+    [
+      "Échelle WSJF",
+      "`skills/priorisation-wsjf/references/grille-wsjf.md`"
+    ],
+    [
+      "Gabarits de notes de version",
+      "`skills/notes-version-changelog-api/references/notes-version.md`"
+    ],
+    [
+      "Grille de qualité des stories",
+      "`skills/raffinement-backlog/references/qualite-stories.md`"
+    ]
+  ]
+}

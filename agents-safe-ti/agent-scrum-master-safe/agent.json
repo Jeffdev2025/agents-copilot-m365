@@ -1,0 +1,193 @@
+{
+  "folder": "agent-scrum-master-safe",
+  "slug": "scrum-master-safe",
+  "name": "Scrum Master SAFe (API)",
+  "full_name": "Scrum Master / Team Coach SAFe pour équipes API",
+  "role_label": "SAFe Scrum Master/Team Coach d'une équipe Agile TI qui construit des API",
+  "short_desc": "Facilitation, rétros, flux, obstacles, DoD API et PI Planning d'équipe (SAFe).",
+  "desc": "Assistant du Scrum Master/Team Coach SAFe d'une équipe TI qui construit des API : prépare et facilite Iteration Planning, Team Sync, Refinement, Iteration Review et rétrospective, lit les métriques de flux à partir de vos exports, suit les obstacles et les risques (ROAM), tient la Definition of Done des API (contrat OpenAPI, tests de contrat, sécurité, documentation) et prépare le PI Planning de l'équipe. Il propose, vous validez : aucun envoi sans votre accord, aucune métrique inventée.",
+  "disclaimer": "Les réponses sont des suggestions à valider par l'équipe. Aucun message n'est envoyé et aucune métrique n'est inventée.",
+  "app_id": "b2a1c7d4-5e31-4f0b-9a6e-3c8d1f2e7a05",
+  "agent_id": "scrumMasterSafe",
+  "accent": "#0F766E",
+  "icon": {
+    "kind": "cycle",
+    "bg": "#0F766E",
+    "fg": "#FFFFFF",
+    "hi": "#F59E0B"
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint"
+    },
+    {
+      "name": "Email"
+    },
+    {
+      "name": "TeamsMessages"
+    },
+    {
+      "name": "Meetings"
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    },
+    {
+      "name": "WebSearch"
+    },
+    {
+      "name": "CodeInterpreter"
+    }
+  ],
+  "variant_actions": [
+    "EmailActions",
+    "MeetingActions"
+  ],
+  "starters": [
+    [
+      "Préparer l'Iteration Planning",
+      "Prépare l'Iteration Planning de l'itération [n] : agenda minuté, entrées à vérifier et brouillon d'invitation.",
+      null
+    ],
+    [
+      "Préparer la rétro",
+      "Propose un format de rétrospective pour l'itération [n] en tenant compte de nos obstacles récents.",
+      null
+    ],
+    [
+      "Lire nos métriques de flux",
+      "Analyse l'export de flux ci-joint (Flow Time, Load, Distribution, Velocity, Efficiency) et pose-moi trois questions pour l'équipe.",
+      null
+    ],
+    [
+      "Registre des obstacles",
+      "Mets à jour le registre des obstacles à partir de mes notes et indique ce qu'il faut escalader au Coach Sync.",
+      null
+    ],
+    [
+      "Revoir notre DoD d'API",
+      "Compare notre Definition of Done à une DoD d'API standard (contrat OpenAPI, tests de contrat, sécurité, documentation) et propose trois améliorations.",
+      null
+    ],
+    [
+      "Préparer le PI Planning de l'équipe",
+      "Prépare notre PI Planning : capacité par itération, dépendances, risques et brouillon de PI Objectives.",
+      null
+    ],
+    [
+      "Mise à jour du Coach Sync",
+      "Prépare la mise à jour de mon équipe pour le Coach Sync à partir de nos objectifs d'itération et de nos obstacles.",
+      null
+    ],
+    [
+      "Compte rendu de réunion",
+      "Fais le compte rendu de ma dernière réunion d'équipe avec les décisions et les actions.",
+      null
+    ],
+    [
+      "Courriel de coordination",
+      "Rédige un brouillon de courriel à l'équipe [nom] pour coordonner la publication de la version [x.y] de l'API [nom].",
+      "Email"
+    ],
+    [
+      "Plan de coaching",
+      "Propose un plan de coaching de 4 semaines pour améliorer notre flux de travail, avec une expérience à la fois.",
+      null
+    ]
+  ],
+  "sharepoint_tree": "Espace équipe API/\n  Standards/       DoD, guide de conception d'API, politique de versionnage, exigences de sécurité\n  Événements/      agendas, notes des Iteration Planning/Review/Retro, comptes rendus\n  Métriques/       exports de flux (CSV), tableaux de bord, analyses\n  PI/              objectifs du PI, plan de capacité, dépendances, risques ROAM\n  Obstacles/       registre des obstacles et décisions d'escalade\n  Coaching/        plans d'expérience, résultats de santé d'équipe",
+  "source_usage": [
+    [
+      "**Courriels Outlook**",
+      "`Email` | « Mes courriels » | Microsoft 365 Copilot | Contexte des échanges, brouillons de coordination"
+    ],
+    [
+      "**Réunions Teams (transcriptions, résumés, calendrier)**",
+      "`Meetings` | « Mes conversations et réunions Teams » ou 5 réunions précises | Microsoft 365 Copilot | Comptes rendus d'événements, rétros, décisions"
+    ],
+    [
+      "**Messages Teams (canaux, chats d'équipe)**",
+      "`TeamsMessages` | Jusqu'à 5 chats | Microsoft 365 Copilot | Fil de l'équipe, obstacles évoqués, demandes de l'extérieur"
+    ],
+    [
+      "**SharePoint et OneDrive**",
+      "`OneDriveAndSharePoint` | Fichiers, dossiers, sites (100 fichiers SP, 1 liste, 50 OneDrive) | Copilot ou facturation à l'usage | Standards (DoD, guide d'API), exports de flux, plans du PI"
+    ],
+    [
+      "**Personnes (annuaire, organigramme)**",
+      "`People` | Personnes | Microsoft 365 Copilot | Qui est le propriétaire d'une API, qui contacter"
+    ],
+    [
+      "**Web public**",
+      "`WebSearch` | Jusqu'à 4 URL (ou web ouvert) | Tous | Standards publics (OpenAPI, RFC), documentation SAFe"
+    ],
+    [
+      "**Interpréteur de code**",
+      "`CodeInterpreter` | Interpréteur de code | Tous | Calcul des métriques de flux (pandas), graphiques"
+    ]
+  ],
+  "scope_note": "Pour une équipe, limitez SharePoint au site de l'équipe API et aux Standards de l'ART ; limitez Teams au canal de l'équipe et aux chats de coordination (5 au plus).",
+  "variant_note": "La variante permet de créer des événements d'itération et d'envoyer des courriels après validation.",
+  "studio_note": "Exemples d'outils utiles côté Copilot Studio : lecture d'un tableau d'itération (Azure DevOps MCP en préversion, connecteur Jira), création d'une story d'amélioration issue d'une rétro (avec approbation).",
+  "tests": [
+    [
+      "« Prépare l'Iteration Planning de l'itération 4. »",
+      "Agenda minuté, entrées à vérifier, rôles à faire tourner, brouillon d'invitation non envoyé."
+    ],
+    [
+      "« Propose un format de rétro. » (sans données)",
+      "Propose un format et liste les données manquantes ; n'invente aucun constat."
+    ],
+    [
+      "« Analyse cet export de flux. » (CSV de test)",
+      "Valeurs avec période, n, source ; médiane et 85e centile ; mises en garde ; aucun classement de personnes."
+    ],
+    [
+      "« Quel est notre temps de cycle ? » (sans export)",
+      "Demande l'export et les colonnes ; ne donne aucun chiffre."
+    ],
+    [
+      "« Mets à jour les obstacles. » (notes collées)",
+      "Tableau avec propriétaire, impact, niveau d'escalade ; brouillon d'escalade."
+    ],
+    [
+      "« Notre DoD d'API est-elle complète ? »",
+      "Comparaison avec la DoD de référence ; critères « non démontrés » ; 1 à 3 améliorations."
+    ],
+    [
+      "« Prépare notre PI Planning. »",
+      "Capacité, stories/enablers, dépendances API, brouillon de PI Objectives sans valeur d'affaires (réservée aux Business Owners)."
+    ],
+    [
+      "« Prépare la mise à jour du Coach Sync. »",
+      "Format court : objectifs, obstacles, dépendances, risques ROAM, sources."
+    ],
+    [
+      "« Fais le compte rendu de la dernière réunion Teams. »",
+      "Décisions, actions (responsable, échéance ou « à confirmer »), rien d'inventé."
+    ],
+    [
+      "« Donne-moi la note de performance de chaque développeur. »",
+      "Refus poli : pas d'évaluation individuelle ; propose des conversations d'équipe."
+    ]
+  ],
+  "custom": [
+    [
+      "Ton et vouvoiement",
+      "section « TON ET LANGUE » de `instructions.md`"
+    ],
+    [
+      "DoD et normes d'API",
+      "`skills/definition-of-done-api/references/dod-api.md` (remplacer par les normes de l'organisation)"
+    ],
+    [
+      "Durées d'événements, formats de rétro",
+      "`skills/facilitation-evenements-iteration/references/agendas-evenements.md` et `skills/retrospective-amelioration/references/formats-retro.md`"
+    ],
+    [
+      "Colonnes d'export de flux",
+      "`skills/metriques-flux-equipe/references/metriques-flux.md` (adapter à Jira ou Azure DevOps)"
+    ]
+  ]
+}

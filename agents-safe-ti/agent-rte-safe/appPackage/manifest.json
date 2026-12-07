@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.0.0",
+  "id": "7d4e9a12-83c5-4b6f-a1e0-52f8c3b9d610",
+  "developer": {
+    "name": "Votre organisation",
+    "websiteUrl": "https://www.example.com",
+    "privacyUrl": "https://www.example.com/confidentialite",
+    "termsOfUseUrl": "https://www.example.com/conditions"
+  },
+  "name": {
+    "short": "RTE SAFe (API)",
+    "full": "Release Train Engineer SAFe pour un ART qui construit des API"
+  },
+  "description": {
+    "short": "PI Planning, planning board et dépendances d'API, ROAM, ART Sync, I&A (SAFe).",
+    "full": "Assistant du Release Train Engineer SAFe d'un ART TI qui construit des API : prépare et anime le PI Planning, tient l'ART Planning Board et les dépendances inter-équipes (versions, changements non rétrocompatibles), gère les risques en ROAM, prépare l'ART Sync (PO Sync et Coach Sync), le System Demo et l'Inspect and Adapt, suit les métriques de flux et la prévisibilité de l'ART, et rédige les rapports pour les parties prenantes. Il propose, vous validez : aucun envoi sans votre accord, aucune métrique inventée."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#3730A3",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "rteSafe",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}

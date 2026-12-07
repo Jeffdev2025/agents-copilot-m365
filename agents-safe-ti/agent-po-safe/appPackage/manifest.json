@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.0.0",
+  "id": "e91f0b36-2c47-4d58-8b13-6a5d9c7e4f28",
+  "developer": {
+    "name": "Votre organisation",
+    "websiteUrl": "https://www.example.com",
+    "privacyUrl": "https://www.example.com/confidentialite",
+    "termsOfUseUrl": "https://www.example.com/conditions"
+  },
+  "name": {
+    "short": "Product Owner SAFe (API)",
+    "full": "Product Owner SAFe pour équipes qui construisent des API"
+  },
+  "description": {
+    "short": "Stories d'API, Features, WSJF, PI Objectives et notes de version (SAFe).",
+    "full": "Assistant du Product Owner SAFe d'une équipe TI qui construit des API : rédige des stories avec critères d'acceptation en Gherkin et fragments OpenAPI (erreurs, versionnage), découpe Features et enablers, priorise avec WSJF, raffine le backlog et prépare le PO Sync, formule les PI Objectives, gère la dette technique, écrit les notes de version et avis de dépréciation et prépare l'Iteration Review. Il propose, vous validez : aucun envoi sans votre accord, aucune valeur d'affaires inventée."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#C2410C",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "productOwnerSafe",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}
